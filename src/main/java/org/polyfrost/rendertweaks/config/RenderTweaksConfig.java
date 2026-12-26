@@ -12,8 +12,8 @@ public class RenderTweaksConfig extends Config {
     }
 
     @Switch(
-        title = "Disable Lightning Bolts",
-        description = "Stop lightning bolts from appearing."
+        title = "rendertweaks.config.disable-lightning",
+        description = "rendertweaks.config.disable-lightning.description"
     )
     public boolean disableLightning = false;
     /*
@@ -26,8 +26,8 @@ public class RenderTweaksConfig extends Config {
      */
 
     @Switch(
-        title = "Disable Fishing Line",
-        description = "Stop the fishing line from appearing."
+        title = "rendertweaks.config.disable-fishing-line",
+        description = "rendertweaks.config.disable-fishing-line.description"
     )
     public boolean disableFishingLine = false;
     /*
