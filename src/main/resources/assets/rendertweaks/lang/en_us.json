@@ -1,0 +1,6 @@
+{
+  "rendertweaks.config.disable-lightning": "Disable Lightning Bolts",
+  "rendertweaks.config.disable-lightning.description": "Stop lightning bolts from appearing.",
+  "rendertweaks.config.disable-fishing-line": "Disable Fishing Line",
+  "rendertweaks.config.disable-fishing-line.description": "Stop the fishing line from appearing."
+}

@@ -1,0 +1,6 @@
+{
+  "rendertweaks.config.disable-lightning": "雷を非表示",
+  "rendertweaks.config.disable-lightning.description": "雷が表示されないようにします。",
+  "rendertweaks.config.disable-fishing-line": "釣り糸を非表示",
+  "rendertweaks.config.disable-fishing-line.description": "釣り糸が表示されないようにします。"
+}
